@@ -896,7 +896,7 @@ function drawFooter(doc, invoice, company, startY, ctx = null) {
   leftY = doc.y + 2
   // Catatan internal (invoice.notes) tidak ditampilkan di PDF — hanya pesan
   // standar pembayaran.
-  const noteText = 'Setelah Pembayaran dilakukan, mohon kirimkan bukti transfer ke email kami atau hubungi admin kami melalui WhatsApp'
+  const noteText = 'Setelah pembayaran dilakukan, mohon kirimkan bukti transfer ke email kami atau hubungi admin kami melalui WhatsApp.  Pembayaran di anggap lunas apabila uang nya sudah tercetak di mutasi rekening'
   doc.font('Helvetica').fontSize(compact ? 7.5 : 8).fillColor(C_DARK)
      .text(noteText, L, leftY, { width: COL_LEFT_W - PAD })
   leftY = doc.y + (compact ? 5 : 6)
